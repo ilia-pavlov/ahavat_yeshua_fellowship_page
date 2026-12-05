@@ -27,8 +27,8 @@ DTSTART;TZID=America/New_York:20261219T120000
 DTEND;TZID=America/New_York:20261219T150000
 SUMMARY:Christmas Service - Ahavat Yeshua Fellowship
 LOCATION:46 10th St\, Staten Island\, NY 10306
-DESCRIPTION:Festive service\, kids' performance and a shared meal. Invite y
- our friends and family!\nhttps://ahavatyeshua.net
+DESCRIPTION:Festive service\, Christmas dinner and a holiday concert. Invi
+ te your friends and family!\nhttps://ahavatyeshua.net
 URL:https://ahavatyeshua.net
 BEGIN:VALARM
 ACTION:DISPLAY
